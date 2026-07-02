@@ -1,0 +1,6 @@
+{
+  "name": "Morning Reader",
+  "description": "Personal daily newspaper dashboard with one-click instant access to the latest Business Standard and Economic Times ePaper PDF editions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
